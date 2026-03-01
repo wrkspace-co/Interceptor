@@ -27,7 +27,7 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^4.3.4
         version: 4.7.0(vite@6.4.1(jiti@1.21.7))
-      interceptor:
+      '@wrkspace-co/interceptor':
         specifier: file:../..
         version: file:../..
       typescript:
@@ -500,6 +500,11 @@ packages:
     peerDependencies:
       vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
 
+  '@wrkspace-co/interceptor@file:../..':
+    resolution: {directory: ../.., type: directory}
+    engines: {node: '>=18'}
+    hasBin: true
+
   anymatch@3.1.3:
     resolution: {integrity: sha512-KMReFUr0B4t+D+OBkjR3KYqvocp2XaSzO55UcB6mgQMd3KbcE+mWTyvVV7D/zsdEbNnV6acZUutkiHQXvTr1Rw==}
     engines: {node: '>= 8'}
@@ -598,11 +603,6 @@ packages:
 
   hoist-non-react-statics@3.3.2:
     resolution: {integrity: sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==}
-
-  interceptor@file:../..:
-    resolution: {directory: ../.., type: directory}
-    engines: {node: '>=18'}
-    hasBin: true
 
   intl-messageformat@10.7.7:
     resolution: {integrity: sha512-F134jIoeYMro/3I0h08D0Yt4N9o9pjddU/4IIxMMURqbAtI2wu70X8hvG1V48W49zXHXv3RKSF/po+0fDfsGjA==}
@@ -1205,6 +1205,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@wrkspace-co/interceptor@file:../..':
+    dependencies:
+      '@babel/parser': 7.29.0
+      '@babel/traverse': 7.29.0
+      '@babel/types': 7.29.0
+      cac: 6.7.14
+      chokidar: 3.6.0
+      dotenv: 16.6.1
+      fast-glob: 3.3.3
+      jiti: 1.21.7
+    transitivePeerDependencies:
+      - supports-color
+
   anymatch@3.1.3:
     dependencies:
       normalize-path: 3.0.0
@@ -1317,19 +1330,6 @@ snapshots:
   hoist-non-react-statics@3.3.2:
     dependencies:
       react-is: 16.13.1
-
-  interceptor@file:../..:
-    dependencies:
-      '@babel/parser': 7.29.0
-      '@babel/traverse': 7.29.0
-      '@babel/types': 7.29.0
-      cac: 6.7.14
-      chokidar: 3.6.0
-      dotenv: 16.6.1
-      fast-glob: 3.3.3
-      jiti: 1.21.7
-    transitivePeerDependencies:
-      - supports-color
 
   intl-messageformat@10.7.7:
     dependencies:
